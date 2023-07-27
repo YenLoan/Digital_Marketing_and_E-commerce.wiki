@@ -1,4 +1,5 @@
 * Terms and definitions from Course 1, Week 1
+
 **Agency**: An outside partner that fulfills a company’s digital marketing and advertising needs
 
 **Business-to-business (B2B):** Refers to when businesses sell products or services to other businesses (when businesses purchase from each other)
